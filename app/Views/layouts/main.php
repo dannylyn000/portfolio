@@ -7,14 +7,20 @@
     <link rel="shortcut icon" href="<?= base_url('favicon.ico') ?>">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
     <style {csp-style-nonce}>
-        body { background: #eef5ff; color: #0a1f44; }
-        .menu { background: #061434; }
-        .heroe { background: linear-gradient(160deg, #061434, #123a7a 60%, #2563c9); color: #fff; }
-        .menu .nav-link { color: #fff; border-radius: 50rem; }
-        .menu .nav-link.active { background: #bbddff; color: #0a1f44; }
-        .card { border: 0; border-radius: 1.25rem; box-shadow: 0 1rem 2rem -1.5rem rgba(10, 31, 68, .6); }
-        .photo { width: 100%; max-width: 280px; aspect-ratio: 3 / 4; object-fit: cover; object-position: center top; border-radius: 140px 140px 1.25rem 1.25rem; border: 4px solid #bbddff; }
-        footer { background: #061434; color: #bbddff; }
+        body { background: #e3f4ff; color: #000; }
+        a { color: #005a8d; }
+        .menu { background: #000; border-bottom: 3px solid #8fd3ff; }
+        .heroe { background: linear-gradient(160deg, #000 0%, #06131d 55%, #12425f 100%); color: #fff; }
+        .menu .nav-link { color: #c6eaff; border-radius: 50rem; }
+        .menu .nav-link:hover { color: #fff; background: #17364a; }
+        .menu .nav-link.active { background: #8fd3ff; color: #000; }
+        .menu .border { border-color: #8fd3ff !important; }
+        .card { background: #fff; border: 0; border-top: 4px solid #8fd3ff; border-radius: 1.25rem; box-shadow: 0 1rem 2rem -1.5rem rgba(0, 0, 0, .55); }
+        .photo { width: 100%; max-width: 280px; aspect-ratio: 3 / 4; object-fit: cover; object-position: center top; border-radius: 140px 140px 1.25rem 1.25rem; border: 4px solid #8fd3ff; }
+        .btn-primary { background: #000; border-color: #000; color: #8fd3ff; }
+        .btn-primary:hover, .btn-primary:focus-visible, .btn-primary:active { background: #8fd3ff !important; border-color: #000 !important; color: #000 !important; }
+        .form-control:focus { border-color: #38aee8; box-shadow: 0 0 0 .25rem rgba(143, 211, 255, .5); }
+        footer { background: #000; color: #8fd3ff; }
     </style>
 </head>
 <body>
